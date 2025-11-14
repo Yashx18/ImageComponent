@@ -6,7 +6,7 @@ export const ImageComponent = () => {
   return (
     <div
       className={cn(
-        'flex h-80 w-full items-center justify-center rounded-lg border border-neutral-300/40 bg-neutral-200/30 dark:border-neutral-800 dark:bg-[#101010]/60',
+        'flex h-80 w-full items-center justify-center rounded-lg border border-neutral-300/40 bg-neutral-200/30 dark:border-neutral-800 dark:bg-[#101010]',
         // Gradients
         'bg-[repeating-radial-gradient(circle,rgba(0,0,0,0.2)_0px,rgba(0,0,0,0.2)_1px,transparent_1px,transparent_12px)] bg-[length:12px_12px] dark:bg-[repeating-radial-gradient(circle,rgba(255,255,255,0.2)_0px,rgba(255,255,255,0.2)_1px,transparent_1px,transparent_12px)]'
       )}
